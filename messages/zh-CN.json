@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "siteName": "申诉通",
+    "tagline": "加州交通罚单申诉助手",
+    "description": "为在美华人提供专业、严谨、可靠的加州交通罚单申诉服务"
+  },
+  "nav": {
+    "howItWorks": "工作流程",
+    "process": "申诉流程",
+    "pricing": "费用",
+    "faq": "常见问题",
+    "login": "登录",
+    "register": "开始申诉",
+    "registerShort": "申诉",
+    "dashboard": "我的申诉",
+    "logout": "退出"
+  },
+  "landing": {
+    "eyebrow": "加利福尼亚州 · 交通罚单申诉",
+    "headline": "让每一次申诉,\n都站在法律之上。",
+    "sub": "依据《加州车辆法典》第 40902 条设立的书面裁决（Trial by Written Declaration）制度,为您逐项整理事实、法律依据与申诉理由,并生成可直接邮寄法院的正式文书。",
+    "ctaPrimary": "开始我的申诉",
+    "ctaSecondary": "了解申诉流程",
+    "trustStripTitle": "建立在加州法典之上",
+    "trustStrip": [
+      "CVC § 40902 · 书面裁决权",
+      "CVC § 40903 · 抗辩陈述",
+      "CVC § 40519 · 延期开庭",
+      "Rule 4.210 · 加州法院规则"
+    ],
+    "valueTitle": "为什么选择我们",
+    "values": {
+      "rigor": {
+        "title": "法律严谨",
+        "body": "每一份申诉书都引用具体法条,按法院收案标准组织段落结构,避免因格式或用语被驳回。"
+      },
+      "bilingual": {
+        "title": "双语支持",
+        "body": "中文填写信息,英文生成文书。专业法律英文,避免机翻常见的条款错用与语气不当。"
+      },
+      "traceable": {
+        "title": "全程追溯",
+        "body": "罚单、证据、申诉书、法院回执、听证排期,按时间线沉淀,一目了然。"
+      },
+      "private": {
+        "title": "隐私优先",
+        "body": "行级数据隔离,仅您本人可见。文书存储采用加密对象存储,未经授权无法访问。"
+      }
+    },
+    "processTitle": "申诉流程",
+    "processSub": "从收到罚单到案件结案的每一步",
+    "steps": [
+      {
+        "num": "I",
+        "title": "录入罚单信息",
+        "body": "上传罚单照片,填入罚单号、法院、违章代码等关键字段。"
+      },
+      {
+        "num": "II",
+        "title": "生成申诉文书",
+        "body": "系统按照法院收案标准,生成包含事实陈述、法律依据与请求的申诉书。"
+      },
+      {
+        "num": "III",
+        "title": "邮寄或提交",
+        "body": "导出 PDF,按指引邮寄至指定法院,或在部分郡通过在线系统提交。"
+      },
+      {
+        "num": "IV",
+        "title": "追踪案件状态",
+        "body": "实时记录案件从提交、受理到裁决的每一次状态变更。"
+      }
+    ],
+    "disclaimerTitle": "重要声明",
+    "disclaimer": "本服务提供文书辅助生成,不构成法律建议,亦不建立律师-客户关系。如您的案件涉及刑事责任、保险争议或复杂事实,建议咨询持牌律师。"
+  },
+  "auth": {
+    "loginTitle": "登录账户",
+    "loginSub": "继续您的申诉记录",
+    "registerTitle": "创建账户",
+    "registerSub": "开始您的第一份申诉",
+    "email": "邮箱",
+    "password": "密码",
+    "passwordHint": "至少 8 位",
+    "passwordConfirm": "确认密码",
+    "fullName": "姓名",
+    "loginSubmit": "登录",
+    "registerSubmit": "创建账户",
+    "toRegister": "还没有账户?",
+    "toLogin": "已有账户?",
+    "registerLink": "注册",
+    "loginLink": "登录",
+    "agreementLead": "点击创建账户即表示您已阅读并同意",
+    "terms": "服务条款",
+    "and": "与",
+    "privacy": "隐私政策"
+  },
+  "dashboard": {
+    "title": "我的申诉",
+    "sub": "所有进行中及已结案的案件",
+    "empty": {
+      "title": "尚未创建申诉记录",
+      "body": "录入您的第一张罚单,我们会陪伴您走完整个申诉流程。",
+      "cta": "新建申诉"
+    },
+    "newCitation": "新建申诉",
+    "greeting": "您好,{name}",
+    "columns": {
+      "citationNumber": "罚单号",
+      "violation": "违章",
+      "court": "法院",
+      "status": "状态",
+      "updated": "最后更新"
+    },
+    "untitled": "草稿（待录入）",
+    "view": "查看"
+  },
+  "citation": {
+    "newTitle": "新建申诉记录",
+    "newSub": "逐项录入罚单信息并上传照片",
+    "detailSub": "申诉详情",
+    "sections": {
+      "citation": "罚单信息",
+      "officer": "执法机关",
+      "court": "法院信息",
+      "vehicle": "车辆与驾驶信息",
+      "financial": "罚款",
+      "notes": "备注",
+      "upload": "罚单照片"
+    },
+    "fields": {
+      "citationNumber": "罚单号",
+      "violationCode": "违章代码（如 VC § 22350）",
+      "violationDescription": "违章描述",
+      "violationDate": "违章日期",
+      "violationTime": "违章时间",
+      "violationLocation": "违章地点",
+      "officerName": "执法警员姓名",
+      "officerBadge": "警员编号",
+      "agency": "执法机关",
+      "courtName": "法院名称",
+      "courtAddress": "法院地址",
+      "fineAmount": "罚款金额（美元）",
+      "dueDate": "应付款/应诉截止日",
+      "licensePlate": "车牌",
+      "vehicleMake": "车辆厂牌",
+      "vehicleModel": "车辆型号",
+      "driverLicenseNumber": "驾照号",
+      "notes": "备注（事实、不认罪理由等）"
+    },
+    "uploadHint": "支持 JPG / PNG / WebP / HEIC / PDF,单个文件 ≤ 10 MB",
+    "uploadCta": "选择文件",
+    "uploadMultiple": "可多选",
+    "actions": {
+      "save": "保存",
+      "saveAndContinue": "保存并继续",
+      "back": "返回",
+      "delete": "删除",
+      "confirmDelete": "确认删除此条申诉记录？此操作不可撤销。",
+      "changeStatus": "更新状态",
+      "uploadDoc": "上传新文件"
+    },
+    "status": {
+      "draft": "草稿",
+      "info_complete": "信息齐备",
+      "appeal_generated": "申诉书已生成",
+      "submitted_tbd": "书面裁决已递交",
+      "submitted_arraignment": "传讯庭已预约",
+      "pending_court_response": "等待法院回复",
+      "hearing_scheduled": "庭审已排期",
+      "trial_de_novo_requested": "申请重审",
+      "dismissed": "案件撤销（胜诉）",
+      "reduced": "减免（罚款/点数）",
+      "traffic_school_granted": "获批交规学校",
+      "guilty_upheld": "维持原判",
+      "appealed_to_appellate": "上诉至上诉庭",
+      "closed": "结案"
+    },
+    "documentKind": {
+      "citation_photo": "罚单照片",
+      "evidence": "证据",
+      "court_letter": "法院信件",
+      "appeal_draft": "申诉书草稿",
+      "submitted_appeal": "已递交申诉书",
+      "other": "其他"
+    },
+    "timeline": {
+      "title": "案件时间线",
+      "initial": "案件创建",
+      "noNote": "—"
+    },
+    "documents": {
+      "title": "相关文件",
+      "empty": "暂无文件。",
+      "size": "{kb} KB",
+      "download": "下载"
+    },
+    "paywall": {
+      "title": "申诉书文件",
+      "lockedLabel": "未解锁",
+      "unlockedLabel": "已解锁",
+      "descLocked": "预览版带有水印,支付后可下载无水印、可直接邮寄法院的正式文书。单次付费,永久解锁此案件。",
+      "descUnlocked": "无水印正式 PDF 已解锁,可随时下载并打印邮寄。",
+      "previewCta": "查看带水印预览",
+      "unlockCta": "解锁正式 PDF — {price}",
+      "downloadCta": "下载正式 PDF",
+      "processing": "正在确认您的支付状态,请稍后刷新页面。",
+      "successBanner": "支付成功,您的 PDF 已解锁。",
+      "cancelBanner": "支付已取消。您可以随时重新发起。",
+      "errorBanner": "无法创建支付链接:{reason}",
+      "configMissing": "支付功能尚未在服务器配置,请稍后再试。"
+    }
+  },
+  "common": {
+    "language": "语言",
+    "footer": {
+      "productSection": "产品",
+      "companySection": "关于",
+      "legalSection": "法律",
+      "about": "关于我们",
+      "contact": "联系我们",
+      "terms": "服务条款",
+      "privacy": "隐私政策",
+      "disclaimer": "免责声明",
+      "copyright": "本服务非法律意见,仅供参考。"
+    }
+  }
+}

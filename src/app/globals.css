@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'ss01', 'cv01', 'cv11';
+  }
+
+  body {
+    @apply bg-surface text-ink font-sans;
+    font-synthesis: none;
+  }
+
+  /* Typographic hygiene — keep multi-line headings balanced and
+     prevent orphaned trailing words on body paragraphs. */
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+  p,
+  li {
+    text-wrap: pretty;
+  }
+
+  /* Chinese (zh-CN, zh-TW) adjustments:
+     - Square CJK glyphs overflow English-tuned clamp sizes; scale displays down.
+     - Tighter line-height on headlines; slightly looser tracking on body.
+     - Proportional alternate metrics (`palt`) reduce awkward half-width gaps. */
+  :lang(zh) .text-display-2xl {
+    font-size: clamp(2.25rem, 0.5rem + 4.5vw, 4.25rem);
+    line-height: 1.15;
+    letter-spacing: 0;
+  }
+  :lang(zh) .text-display-xl {
+    font-size: clamp(2rem, 0.5rem + 3vw, 3.25rem);
+    line-height: 1.2;
+    letter-spacing: 0;
+  }
+  :lang(zh) .text-display-lg {
+    font-size: clamp(1.75rem, 0.75rem + 2vw, 2.75rem);
+    line-height: 1.2;
+    letter-spacing: 0;
+  }
+  :lang(zh) .text-display-md {
+    font-size: clamp(1.5rem, 0.75rem + 1.25vw, 2.125rem);
+    line-height: 1.25;
+    letter-spacing: 0;
+  }
+  :lang(zh) .font-display,
+  :lang(zh) .font-serif-sc {
+    font-feature-settings: 'palt';
+  }
+
+  ::selection {
+    background: oklch(58% 0.12 75 / 0.25);
+  }
+
+  /* Serif display */
+  .font-display {
+    font-family: var(--font-serif), 'Source Serif 4', Georgia, serif;
+    font-feature-settings: 'ss01', 'onum';
+  }
+
+  /* Numeric tabular for ticket numbers, case IDs */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Focus ring — sharp, gold */
+  :focus-visible {
+    outline: 2px solid oklch(58% 0.12 75);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  /* Horizontal rule — thin ink */
+  hr {
+    @apply border-t border-border;
+  }
+
+  /* Selection disabled for decorative numerals */
+  .roman-numeral {
+    user-select: none;
+  }
+}
+
+@layer components {
+  .container-narrow {
+    @apply mx-auto w-full max-w-[68rem] px-6 md:px-10 lg:px-16;
+  }
+
+  .container-prose {
+    @apply mx-auto w-full max-w-[44rem] px-6 md:px-10;
+  }
+
+  /* A thin ink rule with label on the left — editorial section header */
+  .rule-label {
+    @apply flex items-center gap-4 text-xs font-medium uppercase tracking-[0.18em] text-ink-500;
+  }
+  .rule-label::after {
+    content: '';
+    @apply h-px flex-1 bg-border;
+  }
+
+  /* Background that looks like fine paper grain — used sparingly */
+  .paper {
+    background-image:
+      radial-gradient(oklch(22% 0.03 250 / 0.025) 1px, transparent 1px),
+      radial-gradient(oklch(22% 0.03 250 / 0.02) 1px, transparent 1px);
+    background-size: 24px 24px, 48px 48px;
+    background-position: 0 0, 12px 12px;
+  }
+
+  .link-underline {
+    @apply relative inline-block;
+  }
+  .link-underline::after {
+    content: '';
+    @apply absolute -bottom-0.5 left-0 h-px w-full origin-right scale-x-0 bg-current transition-transform duration-400 ease-out-expo;
+  }
+  .link-underline:hover::after {
+    @apply origin-left scale-x-100;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
