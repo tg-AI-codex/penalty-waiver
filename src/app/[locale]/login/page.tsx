@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import { AuthShell } from '@/components/auth/auth-shell';
 import { LoginForm } from './login-form';
+import { DevLoginHint } from './dev-login-hint';
 
 export default async function LoginPage({
   params,
@@ -25,6 +26,7 @@ export default async function LoginPage({
         </p>
       }
     >
+      <DevLoginHint />
       <LoginForm />
     </AuthShell>
   );

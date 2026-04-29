@@ -23,11 +23,11 @@ async function main() {
 
   let userId: string;
   if (existing) {
-    console.log(`[seed] user ${TEST_EMAIL} already exists (${existing.id}), rotating password`);
+    console.log(`[seed] user ${TEST_EMAIL} already exists (${existing.id}), rotating password + role`);
     const passwordHash = await bcrypt.hash(TEST_PASSWORD, 12);
     await db
       .update(schema.users)
-      .set({ passwordHash, fullName: TEST_NAME })
+      .set({ passwordHash, fullName: TEST_NAME, role: 'admin' })
       .where(eq(schema.users.id, existing.id));
     userId = existing.id;
   } else {
@@ -39,6 +39,7 @@ async function main() {
         passwordHash,
         fullName: TEST_NAME,
         preferredLanguage: 'zh-CN',
+        role: 'admin',
       })
       .returning({ id: schema.users.id });
     userId = created.id;
